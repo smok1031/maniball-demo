@@ -1,0 +1,1 @@
+import"./site-lock-DTAuPTKN.js";const t=location.search;/[?&]maint=preview/.test(t)?location.replace("v2/maint.html"+t):location.replace((/[?&](code|error|state|join)=/.test(t)?"v2/team/":"v2/")+t+location.hash);
